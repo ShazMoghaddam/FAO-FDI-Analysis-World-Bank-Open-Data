@@ -1,0 +1,31 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Net inflows by continent, 2000 to 2023, 2015 prices, without Germany 2012",
+    "horizontal": true,
+    "labels": [
+      "Asia (32 countries)",
+      "Americas (18 countries)",
+      "Europe (35 countries)",
+      "Africa (18 countries)",
+      "Oceania (5 countries)"
+    ],
+    "prefix": "$",
+    "showValues": true,
+    "stat": "none",
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      [
+        81.192550265,
+        38.233290403,
+        14.711995321,
+        6.81251814,
+        3.491858828
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

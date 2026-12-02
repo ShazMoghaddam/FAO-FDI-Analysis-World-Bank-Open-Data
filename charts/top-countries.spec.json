@@ -1,0 +1,41 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Top 10 by net inflows, 2000 to 2023, 2015 prices, without Germany 2012",
+    "horizontal": true,
+    "labels": [
+      "China",
+      "Indonesia",
+      "Brazil",
+      "Uruguay",
+      "Argentina",
+      "United States",
+      "Cambodia",
+      "Lao PDR",
+      "Chile",
+      "Colombia"
+    ],
+    "prefix": "$",
+    "showValues": true,
+    "stat": "none",
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      [
+        36.881388836999996,
+        26.861347821000003,
+        10.088231249,
+        5.373636091000001,
+        5.176376792000001,
+        4.526730533,
+        3.7575018559999998,
+        3.6759879429999995,
+        3.6735009650000006,
+        3.105786946
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
