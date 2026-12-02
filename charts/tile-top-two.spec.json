@@ -1,0 +1,16 @@
+{
+  "options": {
+    "heading": "Share of all money",
+    "labels": [
+      "China and Indonesia"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      43
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

@@ -1,0 +1,31 @@
+{
+  "options": {
+    "centerLabel": "Received",
+    "color": [
+      "#6E70F0",
+      "#E2508C",
+      "#D99A0E",
+      "#16A884"
+    ],
+    "decimals": 0,
+    "heading": "Who received the money, 2000 to 2023, 2015 prices",
+    "labels": [
+      "China",
+      "Indonesia",
+      "Next 8 countries",
+      "The other 98 countries"
+    ],
+    "prefix": "$",
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      36.9,
+      26.9,
+      39.4,
+      44.4
+    ],
+    "width": 560
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

@@ -220,7 +220,7 @@ def main() -> None:
     df = an.load()
     CHARTS.mkdir(exist_ok=True)
     for name, draw in charts.ALL.items():
-        draw(df).save(CHARTS / f"{name}.svg")
+        draw(df).save(CHARTS / f"{name}.svg", spec=True)
 
     f = facts(df)
     REPORT.write_text(report(f), encoding="utf-8")
